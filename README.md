@@ -2,13 +2,15 @@
 
 RaktSetu is a demonstration-stage blood-donor coordination platform for donors, participating hospital blood centres, and district oversight teams.
 
-Public MVP: [raktsetu-mvp.mr-devyanshuagrawal.chatgpt.site](https://raktsetu-mvp.mr-devyanshuagrawal.chatgpt.site/)
+Public MVP: [raktsetup.vercel.app](https://raktsetup.vercel.app/)
+
+Vercel serves the static pages and forwards `/api/*` to the [Sites demo backend](https://raktsetu-mvp.mr-devyanshuagrawal.chatgpt.site/), which uses Cloudflare D1 for demo persistence.
 
 > **Important:** This repository is not approved for clinical use or live emergencies. It is not connected to UIDAI, eRaktKosh, a hospital HIS/LIS, an OTP gateway, or a clinical data source. Use only synthetic data.
 
 ## Repository status
 
-The `raktsetu` branch is a clean, history-free snapshot of the latest working version. It contains the current frontend, API routes, persistence layer, database migrations, business rules, audit flow, location dataset, build system, and deployment configuration. Previous proposal drafts, starter examples, unused UI scaffolding, and default template assets are intentionally excluded.
+The `main` branch contains the frontend, API routes, persistence layer, database migrations, business rules, audit flow, location dataset, build system, and deployment configuration.
 
 ## What is implemented
 
